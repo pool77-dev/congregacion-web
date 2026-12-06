@@ -208,21 +208,70 @@ una suscripcion de pago.
 
 ## 6. Suscripciones
 
-Se contempla una zona de contenidos privados
-con acceso sujeto a suscripcion.
+La finalidad principal de las suscripciones sera gestionar
+el acceso opcional a contenidos especiales.
 
-Quedan pendientes de definicion:
+Los contenidos publicos continuaran siendo gratuitos.
 
-- Modelo economico.
+La suscripcion sera independiente de la condicion
+de miembro de la congregacion.
+
+Ser miembro no obligara a contratar una suscripcion.
+La suscripcion tampoco concedera automaticamente
+la condicion de miembro.
+
+Quedan pendientes de definicion y aprobacion:
+
+- Catalogo de contenidos especiales.
 - Tipos de suscripcion.
 - Periodicidad.
-- Proveedor de pagos.
-- Cancelaciones y reembolsos.
-- Gestion de renovaciones.
+- Precios y condiciones economicas.
+- Metodos y proveedor de pago.
+- Renovaciones, cancelaciones y reembolsos.
+- Condiciones legales aplicables.
 
-No se implementaran pagos hasta aprobar estas condiciones.
+No implementar cobros ni activar suscripciones de pago
+hasta aprobar expresamente estas condiciones.
 
-## 7. Panel de administracion
+## 7. Donaciones · Tzedaká
+
+Se habilitara una seccion publica e independiente
+para informar y facilitar las aportaciones voluntarias
+a la congregacion.
+
+Modalidades aprobadas:
+
+- Transferencia bancaria.
+- Bizum.
+
+No se integraran pasarelas de pago ni pagos con tarjeta
+para esta funcionalidad.
+
+Funciones previstas:
+
+- Explicar el proposito de las donaciones.
+- Permitir aportaciones puntuales.
+- Valorar aportaciones periodicas, previa confirmacion
+  de la congregacion.
+- Apoyar campañas o necesidades concretas.
+- Informar de forma transparente sobre el destino
+  de los fondos.
+- Facilitar un contacto para solicitar justificantes
+  de donacion.
+
+Los datos bancarios oficiales se incorporaran cuando
+sean facilitados y verificados por la congregacion.
+
+Las donaciones seran independientes de las cuotas
+de miembros y de las suscripciones.
+
+Donar no concedera automaticamente privilegios,
+condicion de miembro ni acceso a contenidos privados.
+
+La gestion de datos de donantes y justificantes debera
+respetar los requisitos legales y de privacidad aplicables.
+
+## 8. Panel de administracion
 
 El panel permitira a usuarios autorizados:
 
@@ -239,7 +288,7 @@ El panel permitira a usuarios autorizados:
 
 La administracion habitual no requerira modificar codigo.
 
-## 8. Arquitectura tecnologica aprobada
+## 9. Arquitectura tecnologica aprobada
 
 ### Frontend
 
@@ -263,7 +312,7 @@ La administracion habitual no requerira modificar codigo.
 - Logos y recursos biblicos externos.
 - Servicio de correo.
 
-## 9. Seguridad y privacidad
+## 10. Seguridad y privacidad
 
 - Minimo privilegio.
 - RLS correctamente configurado.
@@ -282,7 +331,7 @@ El tratamiento de datos que revelen convicciones religiosas
 requiere determinar y documentar previamente su base juridica
 y las garantias aplicables.
 
-## 10. Experiencia y calidad
+## 11. Experiencia y calidad
 
 La plataforma debera:
 
@@ -295,7 +344,7 @@ La plataforma debera:
 - Facilitar el mantenimiento del contenido.
 - Mantener una identidad visual coherente.
 
-## 11. Entorno y despliegue
+## 12. Entorno y despliegue
 
 El MS-01 con Atlas sera el entorno de desarrollo y pruebas.
 
@@ -306,7 +355,7 @@ No se asumira que el MS-01 deba ser el servidor publico.
 El proyecto tendra repositorio, dependencias, documentacion
 y ciclo de despliegue independientes.
 
-## 12. Fuera del alcance inicial
+## 13. Fuera del alcance inicial
 
 - Aplicacion nativa independiente para Android e iOS.
 - Alojamiento propio de retransmisiones de video.
@@ -319,7 +368,7 @@ y ciclo de despliegue independientes.
 La evolucion a aplicacion nativa se evaluara despues
 de validar la PWA.
 
-## 13. Criterios de aceptacion generales
+## 14. Criterios de aceptacion generales
 
 La primera version se considerara preparada para pruebas
 de usuarios cuando:
@@ -340,7 +389,7 @@ de usuarios cuando:
 - Las pruebas de seguridad y accesibilidad definidas
   hayan sido superadas.
 
-## 14. Decisiones pendientes
+## 15. Decisiones pendientes
 
 - Nombre oficial y dominio de la congregacion.
 - Logotipo, colores y material de identidad visual.
